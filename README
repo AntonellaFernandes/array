@@ -1,0 +1,27 @@
+# Estruturas de Dados
+
+Este projeto reúne a resolução de uma atividade prática desenvolvida em JavaScript utilizando conceitos essenciais de estruturação de dados: **Vetores (Arrays)**. Essa estrutura é uma das bases fundamentais da linguagem, permitindo agrupar, organizar e manipular informações de forma lógica e eficiente.
+
+A aplicação dessas estruturas confere organização aos algoritmos, simulando como dados reais são gerenciados na memória antes de serem processados ou exibidos.
+
+---
+
+### Atividades Desenvolvidas
+
+* **#1 - Soma de Números Pares**
+Crie um programa que leia 10 números inteiros e armazene em um vetor. Em seguida, calcule e exiba a soma apenas dos números pares contidos no vetor.
+
+* **#2 - Gerador de Vetor Aleatório**
+Crie um programa que preencha automaticamente um vetor numérico com 7 números gerados aleatoriamente pelo computador e depois mostre os valores gerados.
+
+* **#3 - Contador de Ocorrências**
+Crie um programa que solicite ao usuário 10 números inteiros e armazene em um vetor. Depois, peça ao usuário para digitar um número e verifique quantas vezes esse número aparece no vetor.
+
+* **#4 - Remoção de Valores Duplicados**
+Peça ao usuário para digitar 10 números e armazene em um vetor. Depois, crie um vetor removendo os valores duplicados. Exiba o vetor original e o vetor sem duplicatas.
+
+---
+
+### Considerações Finais
+
+Esta atividade é um passo essencial para compreender como o JavaScript estrutura informações no mundo real. Dominar a manipulação de vetores nos prepara para lidar com fluxos de dados mais complexos e dinâmicos em projetos futuros.
